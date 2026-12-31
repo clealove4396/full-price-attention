@@ -71,11 +71,6 @@ Visible pixels: 25 / 256
 
 局部注意力本身可以高效实现。这里故意先做全图稠密运算，再丢掉大部分结果，方便区分「算过哪些位置」和「哪些位置真的能影响输出」。项目没有训练精度或性能领先的主张。
 
-## 贡献者
-
-- [clealove4396](https://github.com/clealove4396) 提出问题并维护项目。模型实现、测试和文档由 Codex 协助完成。
-- [Claude Code](https://github.com/claude) 通过 DeepSeek 后端生成了 `count_pairs.py` 初稿和表格输出。初稿漏算了反向相邻对，修正后用 144 种网格尺寸逐一核对。
-
 ## 许可
 
 [MIT + No Capture 1.1](LICENSE) · `LicenseRef-MITNC-1.1` · [上游版本](https://github.com/the-shop/mitnc/tree/v1.1)
